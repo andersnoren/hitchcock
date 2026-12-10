@@ -1,13 +1,22 @@
 # Hitchcock
 
-Hitchcock is a minimal portfolio theme for designers, photographers and other creatives. It features a beautiful responsive design, Block Editor support, a social icon menu, JetPack infinite scroll, custom accent color, custom header image, support for the gallery post format, the option to always show post preview titles, editor styles, and much more.
+[![WordPress.org version](https://img.shields.io/wordpress/theme/v/hitchcock?label=WordPress.org)](https://wordpress.org/themes/hitchcock/)
+[![Active installs](https://img.shields.io/wordpress/theme/installs/hitchcock)](https://wordpress.org/themes/hitchcock/)
+[![Rating](https://img.shields.io/wordpress/theme/rating/hitchcock)](https://wordpress.org/support/theme/hitchcock/reviews/)
+[![License: GPL v2 or later](https://img.shields.io/badge/license-GPL--2.0--or--later-blue)](https://www.gnu.org/licenses/gpl-2.0.html)
+[![WordPress 4.5+](https://img.shields.io/badge/WordPress-4.5%2B-3858e9?logo=wordpress&logoColor=white)](https://wordpress.org/download/)
+[![PHP 5.4+](https://img.shields.io/badge/PHP-5.4%2B-777bb4?logo=php&logoColor=white)](https://www.php.net/)
+[![Demo](https://img.shields.io/badge/demo-hitchcock.andersnoren.se-1f1f1f)](https://hitchcock.andersnoren.se)
+[![Try it in Playground](https://img.shields.io/badge/try%20it%20in-Playground-3858e9?logo=wordpress&logoColor=white)](https://playground.wordpress.net/?theme=hitchcock)
+
+Hitchcock is a minimal portfolio theme for designers, photographers and other creatives. It features a beautiful responsive design, Block Editor support, a social icon menu, Jetpack infinite scroll, custom accent color, custom header image, support for the gallery post format, the option to always show post preview titles, editor styles, and much more.
 
 ![Hitchcock](https://github.com/andersnoren/hitchcock/blob/master/screenshot.jpg)
 
 You can download the latest stable release of Hitchcock [from WordPress.org](https://wordpress.org/themes/hitchcock/).
 
 ## Installing Hitchcock
-1. Download the latest stable version of Hitchcock through the link above, unzip it and upload the theme folder to `wp-content/themes/` in your WordPress installation. You can also install it through Themes → Add New in your WordPress installation.
+1. In your WordPress installation, go to Appearance → Themes → Add Theme and search for “Hitchcock”. You can also download it from [WordPress.org](https://wordpress.org/themes/hitchcock/), unzip it and upload the theme folder to `wp-content/themes/`.
 2. Activate the theme.
 
 ## Contributing
